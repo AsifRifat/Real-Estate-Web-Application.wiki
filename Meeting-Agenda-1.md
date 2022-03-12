@@ -1,5 +1,5 @@
 
-Date/Location: 2-March-2022 at 20:00 via Slack
+Date/Location: 2-March-2022 at 20:00 via 'Google Meet'
 # Information Updates/Reminders
 
 * The next 2-3 weeks, we are going to work on a project.
