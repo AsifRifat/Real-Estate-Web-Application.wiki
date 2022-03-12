@@ -1,4 +1,4 @@
-# Software Requirements Specification for 
+
 # Real Estate Web Application
 ###  Prepared by
 
