@@ -1,4 +1,4 @@
-Date/Location: 02-03-2022, Slack
+Date/Location: 02-03-2022, 'Google meet'
 ## Attendees: 
 Md. Asif Khan Rifat (AR), Sakil Hasan(SH), Sanjana 
 Rahman Nijhu (SN), B.M. Saad Alvee (SA)
