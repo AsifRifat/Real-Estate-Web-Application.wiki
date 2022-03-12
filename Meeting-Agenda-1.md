@@ -1,4 +1,4 @@
-# Meeting Agenda 1
+
 Date/Location: 2-March-2022 at 20:00 via Slack
 ## Information Updates/Reminders
 
