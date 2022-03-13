@@ -257,7 +257,8 @@ implemented in the future.
 * Ensuring portability. The software is a web-based application and is built in Python and
 PostgreSQL. So it is platform-independent.
 
-## Appendix A Glossary
+# Appendix A
+## Glossary
 
 **SRS:** A software requirements specification (SRS) is a document that explains what the software
 will accomplish and how it will function. The software requirements specification puts out
