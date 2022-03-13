@@ -79,3 +79,190 @@ this application.
 ### 1.5 References
 IEEE. IEEE Std 830-1998 IEEE Recommended Practice for Software Requirements Specifications.
 IEEE Computer Society, 1998.
+# Chapter 2
+## Overall Description
+### 2.1 User Classes and Characteristics
+| Tenant/ Buyer |  ● Can view lands or apartments that are up for sale or rent. <br /> ● Can choose from the listed lands. <br /> ● Will be able to contact the real estate agents. |
+| :-------------|:----------------------------------------------------------------------------------------------------------------------------------|
+| Admin         | ● Can advertise properties of realtors for sale or rent through this web app.                                                                   |
+| System        | ● For authentication & notifications.                                                                                                           |
+### 2.2 User Needs
+Our web application program offers to buy and sell homes directly in dozens of markets across the
+country, allowing sellers to control their timeline and users to efficiently find a home without any
+hassle. Both parties can benefit from this web app since buyers will get plenty of options here from
+which they can choose their favourite listings and realtors will also get to advertise their housings.
+For example, if a buyer is wishing to buy a house he/she can filter out the listings according to
+his/her budget and see all the possible options left for him/her. A user can also contact the agent for
+further inquiry through email. Some simple words for our users- “Whether you’re buying, selling or
+renting, we can help you move forward.”
+### 2.3 Operating Environment
+The followings define the operating environment for the “Real Estate Web App”:
+1. Platform: Web Application.
+2. Database: PostgreSQL.
+3. Server System: Localhost.
+4. Operating system: Any (since web app).
+### 2.4 Constraints
+For every project, there are some restrictions/risks that we need to consider in order to ensure a
+project's ultimate success. Some constraints of our project are listed below:
+1. For Network issues, any mobile product has to contend with network latencies and failure
+   points. Planning for these earlier on, or we may find our users losing because they keep
+   staring at a ‘Try again later’ or ‘Connecting…’ message. <br />
+2. We have to develop the application using Python language and Django Framework. <br />
+Cons of Django: <br />
+* No conventions
+* Doesn’t support small projects very well
+* Monolithic framework
+* Multiple request issue
+3. We only have two months to complete the project.
+### 2.5 Assumptions
+The user is assumed to be familiar with the internet since the application is a web-based application.
+It is also assumed that the users know English since they need to communicate through this
+language. The user needs a device which is connected to the internet, that can be either a phone or a
+tablet or a computer and we also assume that every of our users have an email account which is
+needed to verify the actual account in this web. To register as an agent the user will be needing a
+license number which is also assumed to be real all the time.
+# Chapter 3
+## Requirements
+### 3.1 Functional Requirements
+**1. As a tenant** <br />
+**I want to** register and create a profile <br />
+**So that** I can use all the features of the application.<br />
+
+**Confirmation:** <br />
+* Tenants must provide the following information: name, email id and password to create a profile.
+* Tenant's registration will be revoked if any of the fields are left blank or if any information seems to be invalid such as password is less than six characters, “confirm password” does not match with previously written password and if an account already exists with the same email id.
+* While signing up, the application must allow tenants to authenticate themselves using their email addresses and password.
+* To validate their account, users will get a confirmation email at the email address they gave before.
+* Tenants can also log in to their accounts directly using their Google accounts.
+* Tenants can update information on their profiles.
+
+**2. As an admin** <br />
+**I want to** add realtors along with their name, email, photo, description, contact no, hired date e.t.c. <br />
+**So that** realtors can list their properties in the system. <br />
+
+**Confirmation:** <br />
+* Admin has to create a superuser account with name, email and password before getting access.
+* Admin has to log into the administrator server after creating that account.
+* Admin can add realtors by filling up their name, email, photo, description, contact number, hired date e.t.c.
+* Admin can search realtors by their names.
+* Admin can edit realtor’s information.
+
+**3. As an admin** <br />
+**I want to** list the properties of realtors including necessary information, house photos with description, rent amount, location etc.  <br />
+**So that** Realtors are able to sell or rent the properties. <br />
+
+**Confirmation:** <br />
+
+* Admin can add property listings of the existing realtors in the database. Admin has to select for which realtor the property is listed.
+* Admin must attach the realtor's name, title of the ads, property address, city, state, zip code, description, sale type, price, no of bedrooms and bathrooms, property type, area of the property, photos and listed date.
+* Admin has to click the save button after filling up all the information provided by the
+realtors. After that, the listing will be stored successfully in the database.
+* Admin can search and filter listings by realtors' names.
+
+**4. As an admin** <br />
+**I want to** update and remove property listings <br />
+**So that** if Realtors need to modify any information or if the property is already sold. <br />
+
+**Confirmation:** <br />
+* Admin can update property listings by clicking on any existing listing. Admin must save it
+after modifying listing information to get updated.
+* Admin can delete listings if Realtors sold their properties already.
+
+**5. As a tenant** <br />
+**I want to** view all posted ads <br />
+**So that** I can choose to buy or rent my desired property. <br />
+
+**Confirmation:**<br />
+* Tenants can view and browse all property listings summaries on the front page that are listed
+by the admin.
+* Tenants can navigate to the next page of listings via pagination.
+* Tenants can view details of the ads by clicking “view details” of each listing. On that page,
+tenants will get all the information provided by the realtors such as property address, city,
+state, zip code, description, sale type, price, no of bedrooms and bathrooms, property type,
+area of the property, photos and listed date.
+
+**6. As a tenant** <br />
+**I want to** search and sort listings by city and price <br />
+**So that** I have the option to purchase or rent property in a selected area within my budget. <br />
+
+**Confirmation:**<br />
+* Tenants would like to insert the city name in the search box and then click the search button.
+* The system will come up with property listings that are only located in that particular city.
+* Tenants can view the selected properties in a certain region.
+* Tenants may also sort the listings according to price in ascending and descending order.
+
+**7. As a tenant** <br />
+**I'd like to** filter ads <br />
+**So that** I can choose to buy or rent property maintaining desired criteria. <br />
+
+**Confirmation:** <br />
+* Tenants can filter property listings based on some criteria such as sale or rent, minimum
+price, minimum no of bedrooms and bathrooms, property type, minimum size of the
+property, days listed, no of photos e.t.c.
+* Tenants will be able to see the properties which satisfy the given conditions.
+
+**8. As a tenant** <br />
+**I want to** communicate with realtors <br />
+**So that** I can get more information about the property and buy or rent accordingly. <br />
+
+**Confirmation:**<br />
+* Tenants may contact a real estate agent by filling up the contact form.
+* Tenant has to fill up his name, email, subject and detailed query. After that, the tenant has to
+submit it.
+* An email will be sent to the admin’s email account along with the tenant’s given inquiry. All
+the inquiries along with tenant names and emails will be stored in the database.
+
+### 3.2 Nonfunctional Requirement
+
+**Performance Requirements**
+
+* The system must be loaded within minimal response times when users will enter our
+website.
+* The system should be able to handle high traffic from various devices.
+* The search engine will be fast and efficient.
+
+**Scalability Requirements**
+
+* The application is highly scalable; It can be scaled up to millions of users because it is using
+the google cloud platform.
+
+**Security Requirements**
+
+* System will use JSON Web Token Authentication. When the user successfully logs in using
+their credentials, a JSON Web Token will be returned. Since tokens are credentials, great
+care must be taken to prevent security issues.
+* Normal users can just read or write information but they can not edit or modify existing
+information.
+* Because only authenticated users can access the server, the system should be completely
+secure. It should take into account the following three factors:
+    * Confidentiality: The user is able to determine who has access to their information.
+    * Integrity: Only account owners will be allowed to make changes to their data.
+    * Availability: At all times, the application must be accessible.
+
+**Safety Requirements**
+* Since this is an online platform, we won’t have to deal with safety issues much often. But to
+avoid unnecessary risks, and potential crises, rent-seekers and realtors will be able to report
+the issue/problem to administrators for violating community standards.
+
+**Maintainability Requirements**
+
+* The system should be easily maintainable to allow for additional upgrades that can be
+implemented in the future.
+
+**Software Quality Attributes**
+* Accurate and precise processes must be performed by the system to avoid problems.
+* The system must be flexible. Should be easily modified.
+* The execution process must be fast and responsive.
+* The User Interface of the system will be user friendly.
+* Ensuring portability. The software is a web-based application and is built in Python and
+PostgreSQL. So it is platform-independent.
+
+## Appendix A Glossary
+
+**SRS:** A software requirements specification (SRS) is a document that explains what the software
+will accomplish and how it will function. The software requirements specification puts out
+functional and non-functional requirements, as well as a set of use cases that explain how the
+software should interact with the user for a flawless interaction. <br />
+**Tenant:** A rent seeker who usually seeks a house or flat for rent. <br />
+**Realtors:** A person who acts as a real estate agent for the sale and purchase of properties such as
+buildings and land.
