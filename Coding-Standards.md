@@ -1,49 +1,59 @@
-Naming Conventions:
-Using Variable Name:
-We will keep all our variables in lower case. If the variable name is multiple word we will be putting  ‘_’(underscores).
-Example:
-student_name
-student_id
-if necessary for Boolean type variable will start with “is/has/have”. 
-Example:
-is_shop = True
-
-Using  Constants Name:
-Constants will be introduced using the capital letters.
-
-Example
-MAX_NUMBER
-
-Using  Method Name:
-Method name will be in lower case.
-Example:
-def write_function():
-….print("Hello world")
-
-Using  Package and Module Names:
+### Naming Conventions:
+## Using Variable Name:
+We will keep all our variables in lower case. If the variable name is multiple word we will be putting  ‘_’(underscores).<br>
+# Example:<br>
+student_name<br>
+student_id<br>
+if necessary for Boolean type variable will start with “is/has/have”.<br>
+# Example:<br>
+is_shop = True<br>
+ 
+## Using  Constant Name:<br>
+Constants will be introduced using the capital letters.<br>
+ 
+# Example:<br>
+MAX_NUMBER<br>
+ 
+## Using  Method Name:<br>
+Method name will be in lower case.<br>
+# Example:<br>
+def write_function():<br>
+….print("Hello world")<br>
+ 
+## Using  Package and Module Names:<br>
 Package or module name will be in lower case and short as much as possible.
+ <br>
+Using  Class Name:<br>
+Class names will be the Pascal Casing convention.<br>
+# Example:<br>
+class  StudentClass:<br>
+….A = 1<br>
 
-Using  Class Name:
-Class names will be the Pascal Casing convention.
-Example:
-class  StudentClass:
-….A = 1
+## Using  Exception Names:<br>
+The exceptions will be the classes. However we will be adding “Error” after on our exception names (if the exception actually is an error).<br>
+ 
+### Using Braces:<br>
+We will be using braces from the next line instead of beside to look and understand better.<br>
+# Example:<br>
+If(x==y)v
+{<br>
+print(“hello”)<br>
+}<br>
 
-Using  Exception Names:
-The exceptions will be the classes. However we will be adding “Error” after on our exception names (if the exception actually is an error).
+### Indentation:<br>
+Use 4 spaces per indentation level.<br>
+ 
+# Example:<br>
+if (Here_it_is_this and<br>
+….there_it_is_that):<br>
+….do_this()<br>
 
-Using Braces:
-We will be using braces from the next line instead of beside to look and understand better.
-Example:
-If(x==y)
-{
-print(“hello”)
-}
+### Documentation:<br>
+The code will be properly commented for understanding easily. Comments regarding the statements increase the understandability of the code.<br>
 
-Indentation:
-Use 4 spaces per indentation level.
+### Avoiding GOTO statement:<br>
+GOTO statement makes the program unstructured, thus it reduces the understandability of the program and also debugging becomes difficult.<br>
 
-Example:
-if (Here_it_is_this and
-….there_it_is_that):
-….do_this()
+
+
+
