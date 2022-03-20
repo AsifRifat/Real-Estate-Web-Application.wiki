@@ -107,6 +107,28 @@ Exception: The portal stays on the same page if possible.
  
  
  
+Title: Update Post 
+Actor: User(Agent)
+Scenario:
+After logging in to the system, the agent can update their post (his/her apartment details,upload pictures and bio).
+She/he will have to click the update option to update any details.
+Exception:
+If the user(Agent) keeps any option blank after updation.
+The page may not work due to poor internet connection
+Precondition:
+User must be logged in as an agent.
+They must have a strong internet connection.
+Agents must know how to read and write English.
+Agents should be able to operate changes while updating
+Postcondition:
+Successful: Updated successfully
+Unsuccessful: Shows error message or stays on the same page.
+Exception: The portal stays on the same page if possible.
+ 
+ 
+ 
+ 
+
 Title: Contact Agent
 Actor: User
 Scenario:
@@ -141,12 +163,14 @@ If the user keeps any option blank while booking(name, email, contact number)
 User Input error(e.g. numbers instead of characters when typing name).
 Precondition:
 Users are logged in.
+Chosen apartment should be available.
 Users have a stable internet connection.
 Users are familiar with web browsing and can interact with the website.
 Users know how to read and write English.
 Postcondition:
 Successful: The user can successfully confirm their booking.
-Unsuccessful: It will show an error message.
-Exception: The portal stays on the same page if possible
+Unsuccessful: It will show a text “Already Booked” or if it’s a network issue then it will show an error message.
+Exception : The portal stays on the same page if possible
 
 
+ 
