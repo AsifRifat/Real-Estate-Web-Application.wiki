@@ -36,7 +36,7 @@ The exceptions will be the classes. However, we will be adding “Error” after
 # Using Braces:<br>
 We will be using braces from the next line instead of writing the braces beside the if/while/any loop statement to make it visually appealing and to understand the statements better.<br>
 ### Example:<br>
-If(x==y)v
+If(x==y)<br>
 {<br>
 print(“hello”)<br>
 }<br>
@@ -50,10 +50,10 @@ if (Here_it_is_this and<br>
 ….do_this()<br>
 
 # Documentation:<br>
-The code will be properly commented for understanding easily. Comments regarding the statements increase the understandability of the code.<br>
+The code will be properly commented for better understanding. Comments regarding the statements increase the understandability of the code.<br>
 
 # Avoiding GOTO statement:<br>
-GOTO statement makes the program unstructured, thus it reduces the understandability of the program and also debugging becomes difficult.<br>
+GOTO statement makes the program unstructured, thus it reduces the understandability of the program and also debugging the program becomes difficult.<br>
 
 
 
