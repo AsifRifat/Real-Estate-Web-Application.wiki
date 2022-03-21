@@ -13,10 +13,10 @@ Link: [Documentation using Sphinx](https://www.youtube.com/watch?v=hh-5orX1Zt4)
 ### Source Code Documentation Sample:
 * **Source Code:**
 
-<img src="https://user-images.githubusercontent.com/49241824/158811157-35c04300-35fc-43a3-ba1c-2099310b01ef.png" width=60% height=60%> <br />
+<img src="https://user-images.githubusercontent.com/49241824/158811157-35c04300-35fc-43a3-ba1c-2099310b01ef.png" width=80% height=80%> <br />
 
 
 * **HTML Documentation:**
 
-<img src="https://user-images.githubusercontent.com/49241824/158812110-3a9a79b5-da9d-4229-ba41-08964f6b117e.png" width=70% height=85%>
+<img src="https://user-images.githubusercontent.com/49241824/158812110-3a9a79b5-da9d-4229-ba41-08964f6b117e.png" width=80% height=90%>
 
