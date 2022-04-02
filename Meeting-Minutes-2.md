@@ -15,7 +15,7 @@ End Time: 10:25 PM
 |Use Case Details|AR, SH, SN, SA|20/04/2022|
 |Draft UI Design for “Sign Up/ Login” Use Case|SH|20/04/2022|
 |Draft UI Design for “View Listings” Use Case|SN|20/04/2022|
-|Draft UI Design for “Post Ads for Sale/ Rent” Use Case|AR|20/04/2022|
+|Draft UI Design for “Post Ads with Property Details for Sale/Rent” Use Case|AR|20/04/2022|
 |Draft UI Design for “Update and Delete Posted Ads” Use Case|SH|20/04/2022|
 |Draft UI Design for “Search and Sort Ads” Use Case|SA|20/04/2022|
 |Draft UI Design for “Filter Ads” Use Case|AR|20/04/2022|
