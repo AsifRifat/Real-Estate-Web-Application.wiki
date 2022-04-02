@@ -11,16 +11,16 @@ End Time: 10:25 PM
 # Actions
 |Action|Allocated team member(s)|deadline|
 |:----:|:----------------------:|-------:|
-|Use Case Diagram|SA, SN|19/04/2022|
-|Use Case Details|AR, SH, SN, SA|19/04/2022|
-|Draft UI Design for “Sign Up/ Login” Use Case|SH|19/04/2022|
-|Draft UI Design for “View Listings” Use Case|SN|19/04/2022|
-|Draft UI Design for “Post Ads with Property Details for Sale/Rent” Use Case|AR|19/04/2022|
-|Draft UI Design for “Update and Delete Posted Ads” Use Case|SH|19/04/2022|
-|Draft UI Design for “Search and Sort Ads” Use Case|SA|19/04/2022|
-|Draft UI Design for “Filter Ads” Use Case|AR|19/04/2022|
-|Draft UI Design for “Confirm Booking” Use Case|SN|19/04/2022|
-|Draft UI Design for “Contact Realtors” Use Case|SA|19/04/2022|
+|Use Case Diagram|SA, SN|20/03/2022|
+|Use Case Details|AR, SH, SN, SA|20/03/2022|
+|Draft UI Design for “Sign Up/ Login” Use Case|SH|20/03/2022|
+|Draft UI Design for “View Listings” Use Case|SN|20/03/2022|
+|Draft UI Design for “Post Ads with Property Details for Sale/Rent” Use Case|AR|20/03/2022|
+|Draft UI Design for “Update and Delete Posted Ads” Use Case|SH|20/03/2022|
+|Draft UI Design for “Search and Sort Ads” Use Case|SA|20/03/2022|
+|Draft UI Design for “Filter Ads” Use Case|AR|20/03/2022|
+|Draft UI Design for “Confirm Booking” Use Case|SN|20/03/2022|
+|Draft UI Design for “Contact Realtors” Use Case|SA|20/03/2022|
 
   
   
